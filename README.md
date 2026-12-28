@@ -8,10 +8,10 @@ is not public.
 
 ## Use it
 
-- **In the browser:** https://sebi-p.github.io/nimblepdf/ (Chrome, Edge or Safari). It works
+- **In the browser:** https://mageway-apps.github.io/nimblepdf/ (Chrome, Edge or Safari). It works
   offline once loaded, and can be installed as an app from the browser.
 - **On a Mac (Apple Silicon):** download the `.dmg` from
-  [Releases](https://github.com/sebi-p/nimblepdf/releases/latest), open it and drag NimblePDF to
+  [Releases](https://github.com/mageway-apps/nimblepdf/releases/latest), open it and drag NimblePDF to
   Applications.
 
 The Mac app is not signed by Apple, so macOS asks before opening it the first time:
