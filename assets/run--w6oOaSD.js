@@ -1,1 +1,0 @@
-import{c as e}from"./pdf.worker-Cq9uDlaE.js";import{t}from"./files-D1z_x2uD.js";import{t as n}from"./items-B6jphxWZ.js";import{t as r}from"./prune-BE1vjpDr.js";const i=async([i,...a],{ops:o})=>{let s=await e.load(i.bytes);return await n(s,o,a.map(e=>e.bytes)),r(s),[{name:i.name,bytes:await s.save(),type:t}]};export{i as run};

@@ -1,1 +1,0 @@
-import{t as e}from"./ItemsOverlay-2mcPfUAK.js";import{x as t}from"./index-BzX-8zlS.js";var n=t();function r(t){return(0,n.jsx)(e,{...t,newText:t.options})}export{r as default};

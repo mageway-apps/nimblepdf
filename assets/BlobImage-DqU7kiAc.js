@@ -1,1 +1,0 @@
-import{ft as e,vt as t,x as n}from"./index-BzX-8zlS.js";var r=t(e(),1),i=n();function a({blob:e,className:t,alt:n=``}){let a=(0,r.useRef)(null);return(0,r.useEffect)(()=>{let t=URL.createObjectURL(e);return a.current&&(a.current.src=t),()=>URL.revokeObjectURL(t)},[e]),(0,i.jsx)(`img`,{ref:a,alt:n,className:t})}export{a as t};
