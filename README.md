@@ -3,12 +3,12 @@
 A private PDF toolkit that runs entirely on your device. No uploads, no server, no tracking: edit
 text, organise pages, sign, fill and build forms, convert, protect and shrink PDFs, offline.
 
-NimblePDF is free to use. This repository holds its downloads and its web version; the source code
+NimblePDF is free to use. This repository holds its downloads; the source code
 is not public.
 
 ## Use it
 
-- **In the browser:** https://mageway-apps.github.io/nimblepdf/ (Chrome, Edge or Safari). It works
+- **In the browser:** https://web.nimblepdf.app (Chrome, Edge or Safari). It works
   offline once loaded, and can be installed as an app from the browser.
 - **On a Mac (Apple Silicon):** download the `.dmg` from
   [Releases](https://github.com/mageway-apps/nimblepdf/releases/latest), open it and drag NimblePDF to
