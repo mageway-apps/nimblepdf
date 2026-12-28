@@ -1,0 +1,1 @@
+import"./index-BzX-8zlS.js";var e={"top-left":`Top left`,"top-center":`Top centre`,"top-right":`Top right`,"bottom-left":`Bottom left`,"bottom-center":`Bottom centre`,"bottom-right":`Bottom right`};export{e as t};

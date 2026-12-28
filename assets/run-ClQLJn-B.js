@@ -1,0 +1,1 @@
+import{c as e}from"./pdf.worker-Cq9uDlaE.js";import{n as t}from"./items-B6jphxWZ.js";const n=async([n])=>{let r=await e.load(n.bytes);return[{name:`items.json`,bytes:new TextEncoder().encode(JSON.stringify(t(r))),type:`application/json`}]};export{n as run};

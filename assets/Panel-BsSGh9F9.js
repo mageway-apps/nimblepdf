@@ -1,0 +1,1 @@
+import{t as e}from"./PageSelection-Cbefo8oR.js";import{x as t}from"./index-BzX-8zlS.js";var n=t();function r({options:t,onChange:r,disabled:i}){return(0,n.jsx)(e,{label:`Pages to delete`,value:t.pages,onChange:e=>r({pages:e}),allowAll:!1,disabled:i})}export{r as default};
